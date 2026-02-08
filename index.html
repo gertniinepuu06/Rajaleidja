@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="et">
+<head>
+  <meta charset="UTF-8" />
+  <title>Leiud siit ja sealt</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="hero">
+    <div class="container nav-bar">
+      <div class="logo">Leiud siit ja sealt</div>
+      <nav>
+        <a href="#tooted">Tooted</a>
+        <a href="#meist">Meist</a>
+        <a href="#kontakt">Kontakt</a>
+      </nav>
+    </div>
+    <div class="container hero-content">
+      <div>
+        <h1>Unikaalsed leiud, mis räägivad lugu</h1>
+        <p>Valik erilisi esemeid, mis ei ole masstoodang. Iga ese on väike leid siit ja sealt.</p>
+        <a href="#tooted" class="btn-primary">Vaata tooteid</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section id="tooted" class="section">
+      <div class="container">
+        <h2>Valitud leiud</h2>
+        <p class="section-subtitle">Väike valik toodetest – saad hiljem ise juurde lisada.</p>
+
+        <div class="product-grid">
+          <article class="product-card">
+            <img src="https://via.placeholder.com/400x260" alt="Toode 1" />
+            <h3>Vintage vaas</h3>
+            <p class="product-desc">Õrn pastelne toon, sobib nii kingiks kui koju.</p>
+            <div class="product-meta">
+              <span class="price">29 €</span>
+              <button class="btn-secondary">Küsi saadavust</button>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <img src="https://via.placeholder.com/400x260" alt="Toode 2" />
+            <h3>Retro lamp</h3>
+            <p class="product-desc">Hubane valgus ja iseloomuga disain.</p>
+            <div class="product-meta">
+              <span class="price">45 €</span>
+              <button class="btn-secondary">Küsi saadavust</button>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <img src="https://via.placeholder.com/400x260" alt="Toode 3" />
+            <h3>Unikaalne seinapilt</h3>
+            <p class="product-desc">Üks eksemplar – kui läinud, siis läinud.</p>
+            <div class="product-meta">
+              <span class="price">39 €</span>
+              <button class="btn-secondary">Küsi saadavust</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="meist" class="section section-alt">
+      <div class="container two-col">
+        <div>
+          <h2>Leiud siit ja sealt</h2>
+          <p>
+            See pood on loodud armastusest eriliste asjade vastu. Me ei jahtigi täiuslikkust,
+            vaid karakterit – esemeid, millel on oma lugu.
+          </p>
+          <p>
+            Valik muutub ajas: kord on rohkem vintage’i, kord käsitööd, kord täiesti ootamatuid leide.
+          </p>
+        </div>
+        <div class="info-box">
+          <h3>Kuidas ostmine käib?</h3>
+          <ul>
+            <li>Vaata tooted üle</li>
+            <li>Vajuta “Küsi saadavust” ja kirjuta meile</li>
+            <li>Vastame sulle hinna, seisukorra ja tarneinfoga</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="kontakt" class="section">
+      <div class="container contact">
+        <div>
+          <h2>Võta ühendust</h2>
+          <p>Kui mõni ese hakkas silma, kirjuta julgelt – vastame nii kiiresti kui saame.</p>
+          <p><strong>E-post:</strong> sinu.meil@naide.ee</p>
+          <p><strong>Instagram:</strong> @leiud_siit_ja_sealt</p>
+        </div>
+        <form class="contact-form">
+          <label>
+            Nimi
+            <input type="text" placeholder="Sinu nimi" required />
+          </label>
+          <label>
+            E-post
+            <input type="email" placeholder="Sinu e-post" required />
+          </label>
+          <label>
+            Sõnum
+            <textarea rows="4" placeholder="Millise toote kohta soovid küsida?"></textarea>
+          </label>
+          <button type="submit" class="btn-primary">Saada sõnum</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>© <span id="year"></span> Leiud siit ja sealt</span>
+      <span>Unikaalsed leiud, mitte masstoodang.</span>
+    </div>
+    <script>
+      document.getElementById("year").textContent = new Date().getFullYear();
+    </script>
+  </footer>
+</body>
+</html>
